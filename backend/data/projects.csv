@@ -1,0 +1,13 @@
+project_id,project_name,client,status,start_date,end_date,budget,spent,team_size,project_manager,priority,category,completion_pct,schedule_variance,budget_variance,defect_rate,team_utilization,sprint_velocity,risk_level,last_updated
+P001,Phoenix Platform Migration,Acme Corp,active,2025-09-01,2026-06-30,450000,312000,12,Sarah Chen,high,platform,68,-2.5,3.2,1.8,82,8.5,medium,2026-04-18
+P002,Atlas Data Analytics,GlobalTech,active,2025-11-15,2026-08-31,320000,198000,8,James Rodriguez,high,analytics,52,5.0,8.1,3.2,91,6.2,high,2026-04-18
+P003,Velocity Mobile App,FinServe Inc,active,2026-01-10,2026-07-15,180000,95000,6,Priya Patel,critical,mobile,55,-1.0,1.5,0.9,78,9.1,low,2026-04-18
+P004,Quantum API Gateway,TechNova,active,2025-10-01,2026-05-31,280000,245000,10,Michael Kim,high,infrastructure,82,8.5,15.3,4.1,95,5.8,critical,2026-04-18
+P005,Horizon CRM Suite,RetailMax,active,2026-02-01,2026-09-30,520000,178000,14,Elena Vasquez,medium,enterprise,32,0.5,0.2,1.2,74,8.8,low,2026-04-18
+P006,Nebula Cloud Migration,DataFirst,active,2025-08-15,2026-04-30,390000,375000,9,Alex Thompson,critical,cloud,92,12.0,18.7,5.6,97,4.3,critical,2026-04-18
+P007,Spark ML Pipeline,AIVentures,active,2026-01-20,2026-10-31,210000,62000,5,Lisa Wang,medium,ml,28,1.0,0.8,1.5,69,7.5,low,2026-04-18
+P008,Titan ERP Modernization,MegaCorp,active,2025-07-01,2026-12-31,780000,520000,18,Robert Singh,high,enterprise,58,-3.0,4.5,2.4,85,7.8,medium,2026-04-18
+P009,Echo IoT Platform,SmartHome Co,on_hold,2025-12-01,2026-08-15,150000,89000,4,Diana Lee,low,iot,45,15.0,12.4,2.8,45,3.2,high,2026-04-18
+P010,Zenith Security Audit,CyberSafe,completed,2025-10-15,2026-03-31,95000,88000,3,Tom Baker,medium,security,100,-5.0,-7.4,0.3,80,10.2,low,2026-04-01
+P011,Nova Dashboard Redesign,InnoTech,active,2026-03-01,2026-07-31,120000,28000,4,Amy Foster,medium,frontend,22,0.0,0.5,0.8,72,8.0,low,2026-04-18
+P012,Vortex Payment Gateway,PayStream,active,2025-11-01,2026-06-15,340000,268000,11,Kevin Zhao,critical,fintech,75,3.5,6.8,3.8,88,6.5,high,2026-04-18

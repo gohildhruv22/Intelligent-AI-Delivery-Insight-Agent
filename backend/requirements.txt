@@ -1,0 +1,26 @@
+# Core
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+
+# LangChain
+langchain
+langchain-groq
+langchain-community
+langchain-core
+
+# Vector Store & Embeddings
+chromadb
+sentence-transformers
+
+# Data Processing
+pandas
+
+# HTTP
+httpx
+aiohttp
+
+# Utilities
+python-multipart

@@ -1,0 +1,238 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    @apply bg-dark-950 text-dark-100;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-dark-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-dark-600 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-dark-500;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-dark-800/60 backdrop-blur-xl border border-dark-700/50;
+  }
+
+  .glass-light {
+    @apply bg-white/80 backdrop-blur-xl border border-gray-200/50;
+  }
+
+  .gradient-border {
+    @apply relative;
+    background: linear-gradient(135deg, rgba(59,130,246,0.1), rgba(139,92,246,0.1));
+  }
+
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-400 to-purple-400;
+  }
+
+  .hover-card {
+    @apply transition-all duration-300 hover:shadow-xl hover:shadow-primary-500/10 hover:-translate-y-0.5;
+  }
+
+  .status-badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .status-on-track {
+    @apply bg-emerald-500/20 text-emerald-400 border border-emerald-500/30;
+  }
+
+  .status-at-risk {
+    @apply bg-amber-500/20 text-amber-400 border border-amber-500/30;
+  }
+
+  .status-critical {
+    @apply bg-red-500/20 text-red-400 border border-red-500/30;
+  }
+
+  .status-completed {
+    @apply bg-blue-500/20 text-blue-400 border border-blue-500/30;
+  }
+
+  .markdown-content h1 { @apply text-2xl font-bold mt-6 mb-3 text-white; }
+  .markdown-content h2 { @apply text-xl font-semibold mt-5 mb-2 text-white; }
+  .markdown-content h3 { @apply text-lg font-semibold mt-4 mb-2 text-dark-200; }
+  .markdown-content p { @apply mb-3 leading-relaxed; }
+  .markdown-content ul { @apply list-disc list-inside mb-3 space-y-1; }
+  .markdown-content ol { @apply list-decimal list-inside mb-3 space-y-1; }
+  .markdown-content li { @apply text-dark-200; }
+  .markdown-content strong { @apply text-white font-semibold; }
+  .markdown-content code { @apply bg-dark-700 px-1.5 py-0.5 rounded text-primary-300 text-sm; }
+  .markdown-content blockquote { @apply border-l-4 border-primary-500 pl-4 italic text-dark-300; }
+
+  /* HTML report content — force dark theme over LLM inline styles */
+  .report-html-content,
+  .report-html-content * {
+    background-color: transparent !important;
+    color: #cbd5e1 !important;
+    border-color: #334155 !important;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+  }
+  .report-html-content h1 {
+    color: #60a5fa !important;
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+    margin: 1.5rem 0 0.75rem !important;
+    border-bottom: 2px solid #1e40af !important;
+    padding-bottom: 0.5rem !important;
+  }
+  .report-html-content h2 {
+    color: #60a5fa !important;
+    font-size: 1.25rem !important;
+    font-weight: 600 !important;
+    margin: 1.5rem 0 0.5rem !important;
+    border-bottom: 1px solid #334155 !important;
+    padding-bottom: 0.5rem !important;
+  }
+  .report-html-content h3 {
+    color: #93c5fd !important;
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+    margin: 1rem 0 0.5rem !important;
+  }
+  .report-html-content p {
+    margin-bottom: 0.75rem !important;
+    line-height: 1.7 !important;
+    color: #e2e8f0 !important;
+  }
+  .report-html-content ul, .report-html-content ol {
+    margin: 0.5rem 0 1rem 1.25rem !important;
+    list-style: disc !important;
+  }
+  .report-html-content ol { list-style: decimal !important; }
+  .report-html-content li {
+    margin-bottom: 0.5rem !important;
+    line-height: 1.6 !important;
+    color: #e2e8f0 !important;
+    padding: 0.25rem 0 !important;
+    border-bottom: none !important;
+  }
+  .report-html-content strong, .report-html-content b {
+    color: #f1f5f9 !important;
+    font-weight: 600 !important;
+  }
+
+  /* Tables */
+  .report-html-content table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin: 1rem 0 1.5rem !important;
+    border-radius: 0.75rem !important;
+    overflow: hidden !important;
+  }
+  .report-html-content thead,
+  .report-html-content thead tr,
+  .report-html-content thead th {
+    background-color: #1e293b !important;
+    color: #93c5fd !important;
+    font-weight: 600 !important;
+    font-size: 0.8rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    padding: 0.75rem 1rem !important;
+    border: 1px solid #334155 !important;
+  }
+  .report-html-content tbody td {
+    padding: 0.65rem 1rem !important;
+    border: 1px solid #1e293b !important;
+    font-size: 0.85rem !important;
+    color: #e2e8f0 !important;
+    background-color: transparent !important;
+  }
+  .report-html-content tbody tr {
+    background-color: transparent !important;
+    transition: background-color 0.15s ease;
+  }
+  .report-html-content tbody tr:nth-child(even) {
+    background-color: rgba(30, 41, 59, 0.3) !important;
+  }
+  .report-html-content tbody tr:hover {
+    background-color: rgba(59, 130, 246, 0.08) !important;
+  }
+
+  /* Badges / colored spans from LLM */
+  .report-html-content span {
+    padding: 3px 10px !important;
+    border-radius: 9999px !important;
+    font-size: 0.75rem !important;
+    font-weight: 600 !important;
+    border: none !important;
+  }
+  /* Severity-based badge colors */
+  .report-html-content span[style*="4caf50"],
+  .report-html-content span[style*="green"],
+  .report-html-content span[style*="On Track"] {
+    background-color: rgba(16, 185, 129, 0.15) !important;
+    color: #34d399 !important;
+  }
+  .report-html-content span[style*="ff9800"],
+  .report-html-content span[style*="orange"],
+  .report-html-content span[style*="Medium"] {
+    background-color: rgba(245, 158, 11, 0.15) !important;
+    color: #fbbf24 !important;
+  }
+  .report-html-content span[style*="f44336"],
+  .report-html-content span[style*="red"],
+  .report-html-content span[style*="Critical"],
+  .report-html-content span[style*="High"] {
+    background-color: rgba(239, 68, 68, 0.15) !important;
+    color: #f87171 !important;
+  }
+
+  /* Sections */
+  .report-html-content section {
+    margin-bottom: 2rem !important;
+    padding: 1.25rem !important;
+    background-color: rgba(15, 23, 42, 0.4) !important;
+    border: 1px solid #1e293b !important;
+    border-radius: 0.75rem !important;
+  }
+}
+
+@layer utilities {
+  .animate-in {
+    animation: fadeSlideIn 0.4s ease-out forwards;
+  }
+
+  @keyframes fadeSlideIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
